@@ -12,5 +12,5 @@ I am a dedicated student with a focus on practical applications that bridge inno
 
 ## Contact
 
-* **Email:** gabri.mastro28@gmail.com](mailto:gabri.mastro28@gmail.com)
-* **LinkedIn:** Gabriel Mastrogiorgio(https://www.linkedin.com/in/gabrielmastrogiorgio/)
+* **Email:** gabri.mastro28@gmail.com 
+* **LinkedIn:** https://www.linkedin.com/in/gabrielmastrogiorgio/
