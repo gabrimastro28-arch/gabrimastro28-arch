@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there and welcome 👋
 
-<!--
-**gabrimastro28-arch/gabrimastro28-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Gabriel Mastrogiorgio, a student currently pursuing my studies in Applied Statistics MS at Loyola University. This repository serves as a portfolio for my academic projects and my journey in learning new skills.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a dedicated student with a focus on practical applications that bridge innovation and real-world impact. My work draws on a strong foundation in statistics and mathematics, and I am currently building tools that enhance user experiences across various platforms.
+
+---
+
+## Contact
+
+* **Email:** gabri.mastro28@gmail.com](mailto:gabri.mastro28@gmail.com)
+* **LinkedIn:** Gabriel Mastrogiorgio(https://www.linkedin.com/in/gabrielmastrogiorgio/)
