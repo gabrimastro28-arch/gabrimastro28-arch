@@ -1,16 +1,18 @@
-## Hi there and welcome 👋
+### Hi, I'm Gabriel 👋
 
-I'm Gabriel Mastrogiorgio, a student currently pursuing my studies in Applied Statistics MS at Loyola University. This repository serves as a portfolio for my academic projects and my journey in learning new skills.
+M.S. student in Applied Statistics at Loyola University Chicago, graduating in May 2027.
+My background is in mathematics, with a focus on finance and actuarial science.
 
----
+### What I work on
+- 🔋 **Machine learning research** at Ohio State's Center for Automotive Research: forecasting and thermal modeling
+- 📈 **Finance:** company analysis and valuation (in progress)
+- 📊 **Statistics:** experimental design, predictive modeling
 
-## About Me
+### Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![SAS](https://img.shields.io/badge/SAS-1E90FF?style=for-the-badge)
 
-I am a dedicated student with a focus on practical applications that bridge innovation and real-world impact. My work draws on a strong foundation in statistics and mathematics, and I am currently building tools that enhance user experiences across various platforms.
-
----
-
-## Contact
-
-* **Email:** gabri.mastro28@gmail.com 
-* **LinkedIn:** https://www.linkedin.com/in/gabrielmastrogiorgio/
+### Contact
+- **Email:** gabri.mastro28@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/gabrielmastrogiorgio/
