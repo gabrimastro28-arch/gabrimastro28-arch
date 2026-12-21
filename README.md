@@ -5,7 +5,7 @@ My background is in mathematics, with a focus on finance and actuarial science.
 
 ### What I work on
 - 🔋 **Machine learning research** at Ohio State's Center for Automotive Research: forecasting and thermal modeling
-- 📈 **Finance:** company analysis and valuation (in progress)
+- 📈 **Finance:** company analysis and valuation
 - 📊 **Statistics:** experimental design, predictive modeling
 
 ### Tools
